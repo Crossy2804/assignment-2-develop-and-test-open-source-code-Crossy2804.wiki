@@ -1,4 +1,4 @@
-## How to clone or download
+## How to Clone or Download
 
 
-## What's required
+## What's Required
