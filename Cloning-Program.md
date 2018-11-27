@@ -7,8 +7,8 @@ You need to be logged it, near the top right corner there will be a button label
 ### Clone
 For cloning the project you need to use a command line prompt. Using Git Bash is simple:
 1. Open bash and have a new command line 
-2. Navigate to where you wish to save the project                                                                          - - cd /Filename
-3. Command git to go to the github repository by copying the http address that is given when clicking the green Clone or Download button. In git bash you will be to put in the following command:                                                 - - git clone (http address)
+2. Navigate to where you wish to save the project: **cd /Filename**
+3. Command git to go to the github repository by copying the http address that is given when clicking the green Clone or Download button. In git bash you will be to put in the following command: **git clone (http address)**
 4. Once cloned navigate into that file and you can then open it in the IDE
 
 ## What's Required
