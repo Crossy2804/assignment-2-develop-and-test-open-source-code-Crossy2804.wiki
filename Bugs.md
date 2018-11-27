@@ -1,0 +1,2 @@
+# Fuel Purchase Bug
+One bug that will occur is with the purchasing fuel. The textbox where you write how much fuel you want to purchase needs to be filled otherwise renting out the car wont work. If you don't want to purchase fuel just write 0 into the textbox. 
