@@ -1,6 +1,7 @@
 # Vehicle Rental
 ## Getting Started
 Once you open the program you will see a add section, table with vehicles, a box where details will be shown and then the rent section.Each part will be explained below. 
+![](https://github.com/Crossy2804/assignment-2-develop-and-test-open-source-code-Crossy2804/blob/master/images/start.PNG)
 
 ## Adding and Deleting Vehicle
 To add a vehicle into the table you will be required to fill out all the text boxes, once all boxes have been filled out click the 'Add' button.
