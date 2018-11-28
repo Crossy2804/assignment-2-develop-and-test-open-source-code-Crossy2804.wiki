@@ -16,7 +16,9 @@ To view a vehicles full details select a vehicle and click the 'View Details' bu
 1. Select which vehicle you want to rent
 2. Fill in the text box with days or km for renting
 3. Fill in the text box with how much fuel you want to purchase, if wanting no fuel then enter 0
+![](https://github.com/Crossy2804/assignment-2-develop-and-test-open-source-code-Crossy2804/blob/master/images/rent.png)
 4. Click 'Rent by Days' or 'Rent by Kms' button depending on what you want to rent by
 5. Once clicked a message will be displayed saying that the receipt has been printed
+![](https://github.com/Crossy2804/assignment-2-develop-and-test-open-source-code-Crossy2804/blob/master/images/message.PNG)
 6. The receipt can be found in the program folder
-![](https://github.com/Crossy2804/assignment-2-develop-and-test-open-source-code-Crossy2804/blob/master/images/rent.png)
+![](https://github.com/Crossy2804/assignment-2-develop-and-test-open-source-code-Crossy2804/blob/master/images/receipt.PNG)
